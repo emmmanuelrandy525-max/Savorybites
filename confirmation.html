@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation | Savory Bites</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Savory Bites</a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">☰</button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="menu.html">Menu</a>
+                <a href="contact.html">Contact</a>
+                <a href="menu.html#shoppingCart" class="nav-cart">
+                    🛒 <span id="navCartCount">0</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONFIRMATION CONTENT -->
+    <main class="confirmation-section">
+
+        <div class="confirmation-card">
+
+            <div class="success-icon">✓</div>
+
+            <h1>Thank You for Your Order!</h1>
+
+            <p class="confirmation-message">
+                Your order has been received successfully.
+                Thank you for choosing Savory Bites!
+            </p>
+
+            <div class="confirmation-details">
+                <h2>Order Details</h2>
+
+                <div id="confirmedOrder">
+                    <p>Loading your order details...</p>
+                </div>
+
+                <h3>
+                    Total: KSh <span id="confirmedTotal">0</span>
+                </h3>
+            </div>
+
+            <p>Our team will contact you using the details you provided.</p>
+
+            <a href="menu.html" class="confirmation-button">
+                Continue Shopping
+            </a>
+
+            <a href="index.html" class="home-link">
+                Back to Home
+            </a>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Savory Bites. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        // DISPLAY THE SAVED ORDER
+        const savedOrder = JSON.parse(
+            localStorage.getItem("savoryBitesLastOrder")
+        );
+
+        const confirmedOrder =
+            document.getElementById("confirmedOrder");
+
+        const confirmedTotal =
+            document.getElementById("confirmedTotal");
+
+        if (savedOrder) {
+
+            confirmedOrder.innerHTML = `
+                <p><strong>Name:</strong> ${savedOrder.customerName}</p>
+                <p><strong>Phone:</strong> ${savedOrder.phone}</p>
+                <p><strong>Email:</strong> ${savedOrder.email}</p>
+                <hr>
+                <h3>Items Ordered</h3>
+                ${savedOrder.items.map(function(item) {
+                    return `
+                        <p>
+                            ${item.name} × ${item.quantity}
+                            — KSh ${(item.price * item.quantity).toLocaleString("en-KE")}
+                        </p>
+                    `;
+                }).join("")}
+            `;
+
+            confirmedTotal.textContent =
+                savedOrder.total.toLocaleString("en-KE");
+
+        } else {
+
+            confirmedOrder.innerHTML =
+                "<p>No recent order was found.</p>";
+
+        }
+    </script>
+
+</body>
+</html>

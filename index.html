@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Savory Bites | Restaurant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Savory Bites.</h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <a href="#reservation" class="nav-btn">Book a Table</a>
+            <a href="#shoppingCart" class="nav-cart" aria-label="View shopping cart">
+    🛒 <span id="navCartCount">0</span>
+</a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+
+                aria-expanded="false">☰</button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p>WELCOME TO SAVORY BITES</p>
+
+            <h1>Delicious Food,<br>
+                Wonderful Moments.</h1>
+
+            <p>
+                Experience fresh ingredients, amazing flavours
+                and unforgettable meals.
+            </p>
+
+            <a href="#menu" class="main-btn">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Our Restaurant</h2>
+
+        <p>
+            At Savory Bites, we believe good food brings
+            people together. We prepare delicious meals
+            using fresh ingredients and serve every customer
+            with care and passion.
+        </p>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <h2>Our Popular Meals</h2>
+         <!-- Menu Filter Buttons -->
+        <div class="menu-filters">
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="burger">
+                burgers
+            </button>
+
+            <button class="filter-btn" data-filter="pizza">
+                pizza
+            </button>
+           <button class="filter-btn" data-filter="main">
+            main Meals
+
+           </button>
+            <button class="filter-btn" data-filter="salad">
+                salad
+            </button>
+             <button class="filter-btn" data-filter="drink">
+                drink
+            </button>
+        </div>
+
+
+        <div class="menu-container">
+             
+
+            <div class="food-card" data-category="burger">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+                    alt="Beef burger">
+
+                <h3>Beef Burger</h3>
+                <p>Juicy beef burger with fresh vegetables.</p>
+                <h4>KSh 650</h4>
+                <button class="add-to-cart"
+                    data-name="Classic Beef Burger"
+                   data-price="650">
+                   Add to Cart
+                </button>
+            </div>
+             <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=600"
+                alt="Chicken burger">
+            <h3>Crispy Chicken Burger</h3>
+            <p>Crispy chicken, lettuce and our special sauce.</p>
+            <h4>KSh 700</h4>
+            <button class="add-to-cart" data-name="Crispy Chicken Burger" data-price="700">Add to Cart</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=600"
+                alt="Vegetable pizza">
+            <h3>Veggie Pizza</h3>
+            <p>Mushrooms, peppers, olives and melted cheese.</p>
+            <h4>KSh 1,000</h4>
+            <button class="add-to-cart" data-name="Veggie Pizza" data-price="1000">Add to Cart</button>
+        </div>
+        <div class="food-card" data-category="main">
+            <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=600"
+                alt="Grilled chicken">
+                 <h3>Grilled Chicken</h3>
+                 <p>Grilled chicken served with rice and vegetables.</p>
+                 <h4>KSh 950</h4>
+                 <button class="add-to-cart" data-name="Grilled Chicken" data-price="950">Add to Cart</button>
+        </div>
+                 
+        <div class="food-card" data-category="main">
+             <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=600"
+                alt="Beef steak">
+            <h3>Beef Steak</h3>
+            <p>Tender beef steak served with potatoes and vegetables.</p>
+            <h4>KSh 1,400</h4>
+            <button class="add-to-cart" data-name="Beef steak" data-price="1400">Add to Cart</button>
+
+        </div>
+         <!-- SALADS -->
+        <div class="food-card" data-category="salad">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600"
+                alt="Fresh garden salads">
+            <h3>Fresh Garden Salad</h3>
+            <p>A healthy mix of lettuce, cucumber and fresh tomatoes.</p>
+            <h4>KSh 450</h4>
+            <button class="add-to-cart" data-name="Fresh Garden Salad" data-price="450">Add to Cart</button>
+        </div>
+
+        <div class="food-card" data-category="salad">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600"
+                alt="Chicken salad">
+            <h3>Chicken Salad</h3>
+            <p>Fresh vegetables topped with grilled chicken.</p>
+            <h4>KSh 750</h4>
+            <button class="add-to-cart" data-name="Chicken Salad" data-price="750">Add to Cart</button>
+        </div>
+            
+
+            <div class="food-card" data-category="pizza">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+                    alt="Pizza">
+
+                <h3>Cheese Pizza</h3>
+                <p>Freshly baked pizza with delicious toppings.</p>
+                <h4>KSh 1,200</h4>
+                <button class="add-to-cart" data-name="Cheese Pizza" data-price="1200">Add to Cart</button>
+            </div>
+
+            <div class="food-card"  data-category="salad">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600"
+                    alt="Fresh salad">
+
+                <h3>Fresh Salad</h3>
+                <p>A healthy mix of fresh vegetables.</p>
+                <h4>KSh 450</h4>
+                <button class="add-to-cart" data-name="Fresh Salad" data-price="450">Add to Cart</button>
+            </div>
+             <!-- DRINKS -->
+        <div class="food-card" data-category="drink">
+            <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=600"
+                alt="Orange juice">
+            <h3>Fresh Orange Juice</h3>
+            <p>Refreshing freshly squeezed orange juice.</p>
+            <h4>KSh 250</h4>
+            <button class="add-to-cart" data-name="Fresh Orange Juice" data-price="250">Add to Cart</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600"
+                alt="Strawberry milkshake">
+            <h3>Strawberry Milkshake</h3>
+            <p>A creamy and delicious strawberry milkshake.</p>
+            <h4>KSh 400</h4>
+            <button class="add-to-cart" data-name="Strawberry Milkshake" data-price="400">Add to Cart</button>
+        </div>
+       
+        </div>
+        
+
+        <div class="cart-section">
+            <h2>Your Shopping Cart</h2>
+
+            <div id="cartItems">
+                <p>Your cart is currently empty.</p>
+            </div>
+
+            <h3>Total: KSh <span id="cartTotal">0</span></h3>
+
+            <button id="clearCart">Clear Cart</button>
+        </div>
+
+    </section>
+
+
+    <!-- Reservation Section -->
+    <section class="reservation" id="reservation">
+        <h2>Book Your Table</h2>
+
+        <form id="bookingForm">
+            <input type="text" id="customerName"
+                placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                placeholder="Your Email" required>
+
+            <input type="date" id="bookingDate" required>
+
+            <input type="number" id="guests"
+                placeholder="Number of Guests"
+                min="1" max="20" required>
+
+            <button type="submit">Reserve Now</button>
+        </form>
+
+        <p id="bookingMessage" aria-live="polite"></p>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact">
+        <h2>Savory Bites.</h2>
+
+        <p>Good Food. Great Memories.</p>
+
+        <p>Email: info@savorybites.com</p>
+
+        <p>Phone: +254 700 000 000</p>
+
+        <p>&copy; 2026 Savory Bites. All rights reserved.</p>
+    </footer>
+    <!-- EmailJS library -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

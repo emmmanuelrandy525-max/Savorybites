@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Savory Bites</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Savory Bites</a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">☰</button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="menu.html">Menu</a>
+                <a href="contact.html">Contact</a>
+                <a href="menu.html#shoppingCart" class="nav-cart">
+                    🛒 <span id="navCartCount">0</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CHECKOUT -->
+    <section class="page-hero">
+        <h1>Checkout</h1>
+        <p>Almost there! Complete your details to place your order.</p>
+    </section>
+
+    <main class="checkout-section">
+
+        <div class="checkout-form-container">
+            <h2>Delivery Information</h2>
+
+            <form id="checkoutForm">
+                <label for="checkoutName">Full Name</label>
+                <input type="text" id="checkoutName" required
+                    placeholder="Enter your full name">
+
+                <label for="checkoutPhone">Phone Number</label>
+                <input type="tel" id="checkoutPhone" required
+                    placeholder="Enter your phone number">
+
+                <label for="checkoutEmail">Email Address</label>
+                <input type="email" id="checkoutEmail" required
+                    placeholder="Enter your email">
+
+                <label for="deliveryAddress">Delivery Address</label>
+                <textarea id="deliveryAddress" rows="3" required
+                    placeholder="Enter your delivery address"></textarea>
+
+                <label for="orderNotes">Order Notes (Optional)</label>
+                <textarea id="orderNotes" rows="3"
+                    placeholder="Any special instructions?"></textarea>
+
+                <button type="submit">Place Order</button>
+                <p id="checkoutFeedback" aria-live="polite"></p>
+            </form>
+        </div>
+
+        <div class="order-summary">
+            <h2>Your Order Summary</h2>
+
+            <div id="checkoutItems">
+                <p>Your cart is empty.</p>
+            </div>
+
+            <div class="checkout-total">
+                <strong>Total: KSh <span id="checkoutTotal">0</span></strong>
+            </div>
+
+            <a href="menu.html#shoppingCart" class="back-to-menu">
+                Back to Menu
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Savory Bites. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

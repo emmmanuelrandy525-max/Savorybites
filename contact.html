@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Savory Bites</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Savory Bites</a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">☰</button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="menu.html">Menu</a>
+                <a href="contact.html" class="active">Contact</a>
+                <a href="index.html#reservation" class="nav-btn">Book a Table</a>
+                <a href="menu.html#shoppingCart" class="nav-cart">
+                    🛒 <span id="navCartCount">0</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTACT HERO -->
+    <section class="page-hero">
+        <h1>Get in Touch</h1>
+        <p>We'd love to hear from you. Contact us for questions, feedback or reservations.</p>
+    </section>
+
+    <!-- CONTACT CONTENT -->
+    <section class="contact-section">
+        <div class="contact-info">
+            <h2>Contact Information</h2>
+            <p>Have a question or need assistance? Reach out to us.</p>
+
+            <div class="contact-detail">
+                <h3>📍 Our Location</h3>
+                <p>[Add your restaurant address]</p>
+            </div>
+
+            <div class="contact-detail">
+                <h3>📞 Phone Number</h3>
+                <p>[Add your phone number]</p>
+            </div>
+
+            <div class="contact-detail">
+                <h3>✉️ Email Address</h3>
+                <p>[Add your restaurant email]</p>
+            </div>
+
+            <div class="contact-detail">
+                <h3>🕒 Opening Hours</h3>
+                <p>Monday – Sunday: [Add opening hours]</p>
+            </div>
+        </div>
+
+        <div class="contact-form-container">
+            <h2>Send Us a Message</h2>
+
+            <form id="contactForm">
+                <label for="contactName">Your Name</label>
+                <input type="text" id="contactName"
+                    placeholder="Enter your name" required>
+
+                <label for="contactEmail">Your Email</label>
+                <input type="email" id="contactEmail"
+                    placeholder="Enter your email" required>
+
+                <label for="contactSubject">Subject</label>
+                <input type="text" id="contactSubject"
+                    placeholder="Enter message subject" required>
+
+                <label for="contactMessage">Your Message</label>
+                <textarea id="contactMessage" rows="5"
+                    placeholder="Write your message here..."
+                    required></textarea>
+
+                <button type="submit">Send Message</button>
+                <p id="contactFeedback" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Savory Bites. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
